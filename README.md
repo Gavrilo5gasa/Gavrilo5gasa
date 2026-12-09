@@ -1,8 +1,9 @@
-## Hi there 👋
+## I am Gavrilo, just call me Gav if the name is hard to say
+Hi I am a Jr.Dev who is currently learning how to code soo my coding is not the best.
+Also I do vibecode a lot if something is hard :<, BUT I am trying to get better at coding and not vibecode anything
+Soo Yeah that's it for now.
 
 <!--
-**Gavrilo5gasa/Gavrilo5gasa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
